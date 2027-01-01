@@ -1,4 +1,4 @@
-<img src="visual.svg" width="100%" alt="Schwebende Chicken Nuggets">
+<img src="metanuggets.svg" width="100%" alt="Schwebende Chicken Nuggets">
 
 <!-- latest:start -->
 <h3>Latest blog posts</h3>
