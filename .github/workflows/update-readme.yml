@@ -14,11 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 .github/update-readme.py
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
       - run: |
           git diff --quiet README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update latest posts and commits" README.md
+          git commit -m "Update latest blog posts" README.md
           git push
