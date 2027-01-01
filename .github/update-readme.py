@@ -17,7 +17,7 @@ def entry(title, url, note):
     title = " ".join(title.split())
     if len(title) > 120:
         title = title[:119].rstrip() + "…"
-    return f'<li><a href="{html.escape(url)}">{html.escape(title)}</a><br><sub>{html.escape(note)}</sub></li>'
+    return f'<li><a href="{html.escape(url)}">{html.escape(note)} – {html.escape(title)}</a></li>'
 
 
 def posts():
